@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="#research"><img src="./assets/research.svg" alt="学术科研 · 2 项"></a>&nbsp;
-  <a href="#development"><img src="./assets/development.svg" alt="开发项目 · 6 项"></a>&nbsp;
+  <a href="#development"><img src="./assets/development.svg" alt="开发项目 · 7 项"></a>&nbsp;
   <a href="#tools"><img src="./assets/tools.svg" alt="技术栈"></a>
 </p>
 
@@ -40,6 +40,7 @@
 
 ### 🤖 AI 应用与文档处理
 
+- **[审计数字人工作台 · Shenji Web](https://github.com/sttyyy/shenji-web)** · 在本地核对银行流水、复核工程造价。审计底稿保留源表行号，方便逐条核查差异。
 - **[执法文书智能辅助系统](https://github.com/sttyyy/law-enforcement-agent)** · 从工单中提取关键事实，检索相似案例，生成《不予立案告知书》草案并标注风险，供人工复核。
 
 ### 🌐 Web 应用与网站
@@ -63,7 +64,7 @@
 <p align="center">
   <picture>
     <source media="(max-width: 700px)" srcset="./assets/overview-mobile.png">
-    <img src="./assets/overview.png" width="100%" alt="展示 8 个项目，学术科研 2 项、开发 6 项。9 个项目仓库按主语言分为 Python 4 个、HTML 3 个、Java 1 个、BibTeX Style 1 个。">
+    <img src="./assets/overview.png" width="100%" alt="展示 9 个项目，学术科研 2 项、开发 7 项。10 个项目仓库按主语言分为 Python 4 个、HTML 3 个、Java 2 个、BibTeX Style 1 个。">
   </picture>
 </p>
 
